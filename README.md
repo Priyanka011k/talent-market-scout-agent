@@ -150,7 +150,7 @@ The report communicates data limitations and confidence levels to avoid presenti
 
 ## Architecture
 
-See [`architecture.md`](architecture.md) for the system architecture, LangGraph workflow, state management, and design decisions.
+See [Architecture](architecture.md) for the system architecture, LangGraph workflow, state management, and design decisions.
 
 ## Future Improvements
 
